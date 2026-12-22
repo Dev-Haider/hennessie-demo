@@ -72,7 +72,7 @@ export interface FaqItem {
 export const OFFICIAL_LOGO_URL =
   'https://hennessiehandcrafted.myshopify.com/cdn/shop/files/logo.png?v=1754351726&width=600';
 
-export const FALLBACK_LOGO_URL = '/assets/aistudio/image_3b637448.png';
+export const FALLBACK_LOGO_URL = '/assets/images/image_3b637448.png';
 
 export const QUICK_SEARCH_CHIPS = [
   'Pet Doormat',
