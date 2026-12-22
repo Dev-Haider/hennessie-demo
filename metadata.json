@@ -1,6 +1,0 @@
-{
-  "name": "Hennessie Handcrafted",
-  "description": "Indie handmade home decor, custom pet photo doormats, handmade wreaths, small-batch candles, and cozy crochet gifts handcrafted in Columbia, Maryland.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
